@@ -1,0 +1,30 @@
+form {
+    width: 300px;
+    color: #2D2D2D;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+fieldset { padding: 10px; }
+
+legend { font-size: 1.4em; }
+
+label {
+    display: block;
+    margin-top: 6px;
+    font-size: 1.1em;
+}
+
+input[type="text"],
+select,
+textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    font-size: 1.1em;
+    color: #2D2D2D;
+    border: 1px solid #ccc;
+}
+
+textarea { height: 280px; resize: vertical; }
